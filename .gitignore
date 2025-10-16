@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+energy_pm.db
+uploads/
+.DS_Store
